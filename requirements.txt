@@ -1,0 +1,22 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+
+# Agent orchestration
+langgraph
+langchain-core
+
+# LLM
+mistralai
+
+# Web search tool
+tavily-python
+
+# Frontend
+streamlit
+requests
+sseclient-py
+
+# Utils
+tqdm
